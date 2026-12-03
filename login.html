@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login | cadastro</title>
+    <link rel="stylesheet" href="./login.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <a href="./principal.html" class="logo">Auto<span>Lux</span></a>
+        
+        <nav class="menu">
+            <a class="aa" href="./principal.html#inicio">Início</a>
+            <a class="bb" href="./principal.html#carros">Carros</a>
+            <a class="cc" href="./principal.html#rodape">Sobre nós</a>
+            <a class="dd" href="./principal.html#contacto">Contacto</a>
+        </nav>
+        <a href="./login.html" class="botao botao-menu">Faça login</a>
+    </header>
+
+    <section class="containerPai">
+        <div class="card loginActive">
+            <div class="esquerda">
+                <div class="formLogin">
+                    <h2>Login</h2>
+                    <form>
+                        <input type="email" id="email" placeholder="E-mail" required>
+                        <input type="password" id="pass" placeholder="Senha" required>
+                        <button type="button" id="btnlogin" class="btt">Entrar</button>
+                    </form>
+                </div>
+                <div class="facaLogin">
+                    <h2>Já tem <br> uma conta?</h2>
+                    <p>Faça login para continuar a utilizar a plataforma e aceder às suas informações de forma rápida e segura</p>
+                    <button class="loginButton"> Faça Login</button>
+                </div>
+            </div>
+            <div class="direita">
+                <div class="formCadastro">
+                    <h2>Cadastro</h2>
+                    <form>
+                        <input type="text" placeholder="Nome" id="nome" required>
+                        <input type="email" placeholder="E-mail" id="emailCadastro" required>
+                        <input type="password" placeholder="Senha" id="senha" required>
+                        <input type="password" placeholder="Confirme a sua senha" id="confirmar" required>
+                        <button type="button" class="btt" id="btnCadastro">Cadastrar</button>
+                    </form>
+                </div>
+                <div class="facaCadastro">
+                    <h2>Não tem <br> uma conta?</h2>
+                    <p>Crie o seu cadastro gratuitamente para guardar as suas preferências, acompanhar as suas atividades e aceder aos recursos disponíveis. O processo é rápido </p>
+                    <button class="cadastroButton">Cadastra-se</button>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+<script src="login.js" defer></script>
+</html>

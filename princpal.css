@@ -1,0 +1,267 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --preto: #101010;
+  --cinza: #666666;
+  --claro: #f5f5f5;
+  --branco: #ffffff;
+  --vermelho: #e63946;
+  --vermelho-escuro: #b92330;
+  --branco-suave: #f1f5f9;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: var(--branco-suave);
+  background: radial-gradient(circle, #dc2626 0%, #7f1d1d 35%, #111827 70%, #000000 100%) fixed;
+  line-height: 1.6;
+  overflow-x: clip;
+}
+
+.cabecalho {
+  width: 100%;
+  padding: 22px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: radial-gradient(#3a3a3a, #000000);
+  border-bottom: 1px solid #000000;
+}
+
+.logo {
+  color: var(--branco);
+  font-size: 1.7rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.logo span {
+  color: var(--vermelho);
+}
+
+.menu {
+  display: flex;
+  gap: 28px;
+}
+
+.menu a {
+  color: var(--branco-suave);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.menu a:hover,
+.link-carro:hover {
+  color: var(--vermelho);
+}
+
+.aa:hover,
+.bb:hover,
+.cc:hover,
+.dd:hover {
+  transform: translateY(-2px);
+}
+
+.botao {
+  display: inline-block;
+  padding: 13px 22px;
+  border-radius: 5px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.botao-principal,
+.botao-menu {
+  color: var(--branco);
+  background: var(--vermelho);
+}
+
+.botao-principal:hover,
+.botao-menu:hover {
+  background: var(--vermelho-escuro);
+  transform: scale(1.03);
+}
+
+.botao-secundario {
+  color: var(--branco-suave);
+  border: 1px solid var(--branco);
+  background: transparent;
+}
+
+.botao-secundario:hover {
+  backdrop-filter: blur(100px);
+  border: none;
+  transform: scale(1.03);
+}
+
+.hero {
+  min-height: 78vh;
+  display: flex;
+  align-items: center;
+  padding: 80px 7%;
+  color: var(--branco);
+  background:
+    linear-gradient(90deg, rgba(0, 0, 0, 0.82), rgba(0, 0, 0, 0.25)),
+    url('./img/principal.jpg') center / cover no-repeat;
+}
+
+.hero-conteudo {
+  max-width: 650px;
+}
+
+.etiqueta,
+.categoria {
+  color: var(--vermelho);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.grade-carros {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  margin: 20px;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.grade-carros br {
+  display: none;
+}
+
+article {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--vermelho);
+  border-radius: 15px;
+  overflow: hidden;
+  background: radial-gradient(circle, #dc2626 0%, #7f1d1d 35%, #111827 70%, #000000 100%);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  will-change: transform;
+}
+
+article img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+article:hover {
+  transform: translateY(-4px);
+  border-color: var(--branco-suave);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+}
+
+article:hover img {
+  transform: scale(1.03);
+}
+
+article:hover h3 {
+  color: var(--vermelho);
+}
+
+.informacao-carro {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 16px;
+}
+
+.informacao-carro .link-carro {
+  margin-top: auto;
+  padding-top: 12px;
+  color: var(--branco-suave);
+  text-decoration: none;
+  font-weight: 700;
+}
+.informacao-carro .link-carro:hover{
+  color: var(--vermelho-escuro);
+}
+
+h2 {
+  color: var(--branco);
+  margin: 10px;
+  transition: color 0.3s ease;
+}
+
+p {
+  color: var(--branco-suave);
+  line-height: 1.6;
+  margin: 10px;
+  transition: color 0.3s ease;
+}
+
+fieldset {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 12px;
+  padding: 20px;
+  max-width: 420px;
+  width: 100%;
+  color: var(--branco-suave);
+}
+
+input,
+textarea {
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 0.9rem;
+  font-family: inherit;
+  background-color: rgba(255, 255, 255, 0.16);
+  color: var(--branco);
+  transition: background-color 0.25s ease;
+}
+
+input {
+  width: 220px;
+  height: 38px;
+}
+
+textarea {
+  width: 100%;
+  max-width: 320px;
+  min-height: 90px;
+}
+
+input:focus,
+textarea:focus {
+  background-color: rgba(255, 255, 255, 0.24);
+}
+
+::placeholder {
+  color: rgba(241, 245, 249, 0.75);
+}
+
+.rodape {
+  border-top: 1px solid #000000;
+  text-align: center;
+  background-color: var(--vermelho-escuro);
+  color: var(--branco-suave);
+  padding: 20px;
+}

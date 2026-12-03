@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pagamento</title>
+
+</head>
+<body>
+<header class="cabecalho">
+    <a href="./principal.html" class="logo">Auto<span>Lux</span></a>
+        
+    <nav class="menu">
+        <a class="aa" href="./principal.html#inicio">Início</a>
+        <a class="bb" href="./principal.html#carros">Carros</a>
+        <a class="cc" href="./principal.html#rodape">Sobre nós</a>
+        <a class="dd" href="./principal.html#contacto">Contacto</a>
+    </nav>
+    <a href="./login.html" class="botao botao-menu">Faça login</a>
+</header>
+<br>
+<fieldset>
+    <div class="container">
+
+    <h2>Pagamento</h2>
+
+    <div class="input-group">
+        <label>Nome no Cartão</label>
+        <input type="text" id="nome">
+    </div>
+
+    <div class="input-group">
+        <label>Número do Cartão</label>
+        <input type="text" id="cartao" maxlength="16">
+    </div>
+
+    <div class="linha">
+
+        <div class="input-group">
+            <label>Validade</label>
+            <input type="text" id="validade" placeholder="MM/AA">
+        </div>
+
+        <div class="input-group">
+            <label>Senha</label>
+            <input type="password" id="cod" maxlength="4">
+        </div>
+
+    </div>
+
+    <a href="./principal.html">
+        <button type="button" id="btnn">Pagar Agora</button>
+    </a>
+
+</div>
+</fieldset>
+
+</body>
+<link rel="stylesheet" href="./pagamento.css">
+<script src="./pagamento.js"></script>
+</html>
